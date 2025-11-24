@@ -1,0 +1,13 @@
+.products {
+    &__main {
+        display: flex;
+    }
+
+    &__cards {
+        flex: 1;
+    }
+
+    &__filter {
+        flex: 0 0 20%;
+    }
+}

@@ -1,0 +1,93 @@
+@use "../Base/vars.scss" as vars;
+
+
+.benefits {
+    background-color: vars.$color-white;
+    padding: 8rem 0;
+    font-size: 1.4rem;
+    margin: 5rem 0;
+
+    &__content {
+        max-width: 90%;
+        margin: 0 auto
+    }
+
+    &__top {
+        background-color: #030E37;
+        color: vars.$color-white;
+        padding: 3rem 5rem;
+        color: vars.$color-white;
+        display: flex;
+        gap: 3rem;
+        border-radius: 1rem;
+
+        &-text {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+
+            & h3 {
+                margin-bottom: 1rem;
+            }
+
+            & p {
+                margin-bottom: 2rem;
+                color: vars.$color-light-grey;
+                font-weight: 300;
+            }
+
+            & a {
+                padding: .5rem 4.5rem;
+            }
+        }
+
+        &-media {
+            background-color: vars.$color-white;
+            width: 35rem;
+            height: 25rem;
+        }
+    }
+
+    &__bottom {
+        display: flex;
+        margin-top: 1rem;
+        align-items: center;
+
+        gap: 1rem;
+
+        &-widget {
+            flex: 1;
+            display: flex;
+            gap: 2rem;
+            padding: 3rem 5rem;
+            border-radius: 1rem;
+
+            & svg {
+                font-size: 8rem;
+                ;
+            }
+
+            &-text {
+                & h5 {
+                    color: vars.$color-dark;
+                    margin-bottom: 1rem;
+                }
+
+                & p {
+                    font-weight: 300;
+                }
+            }
+
+        }
+
+        &-widget:nth-child(1) {
+            background-color: #DFF1ED;
+        }
+
+        &-widget:nth-child(2) {
+            background-color: #D9E9F2;
+        }
+    }
+}

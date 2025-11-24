@@ -1,0 +1,29 @@
+@use "./vars.scss" as vars;
+
+.container {
+  margin-inline: auto;
+  width: Min(90%, 120rem);
+}
+
+.split {
+  display: flex;
+
+}
+
+.cta-color-t1 {
+  background-color: vars.$color-t1;
+  color: vars.$color-white;
+}
+
+
+.rounded {
+  padding: .2rem 3.5rem;
+  border-radius: 10rem;
+}
+
+.cta-color-t2 {
+  background-color: vars.$color-t2;
+  color: vars.$color-white;
+  font-weight: 300;
+  text-align: center;
+}
